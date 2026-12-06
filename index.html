@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>אלון צילומים דיגיטליים | שירותי דפוס בפתח תקווה</title>
-  <meta name="description" content="אלון צילומים דיגיטליים, שירותי דפוס בהמרץ 22 פתח תקווה. רולאפים, כרטיסי ביקור, מדבקות והזמנות לאירועים." />
+  <meta name="description" content="אלון צילומים דיגיטליים, שירותי דפוס בהמרץ 22 פתח תקווה. רולאפים, כרטיסי ביקור, מדבקות, תפריטים והזמנות לאירועים. 4.5 בגוגל." />
   <meta name="robots" content="noindex, nofollow" />
   <meta name="theme-color" content="#f3f4f8" />
   <link rel="icon" href="favicon.svg?v=1" type="image/svg+xml" />
@@ -12,26 +12,38 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=1" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
   <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="vendor/lenis.css" />
   <link rel="stylesheet" href="css/base.css?v=1" />
-  <link rel="stylesheet" href="css/theme.css?v=1" />
+  <link rel="stylesheet" href="css/sections.css?v=1" />
+  <link rel="stylesheet" href="css/fx.css?v=1" />
+  <link rel="stylesheet" href="css/theme.css?v=2" />
   <script>document.documentElement.classList.add("js");</script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"LocalBusiness","name":"אלון צילומים דיגיטליים - שירותי דפוס","telephone":"+972-3-924-5645",
    "address":{"@type":"PostalAddress","streetAddress":"המרץ 22","addressLocality":"פתח תקווה","addressCountry":"IL"},
-   "geo":{"@type":"GeoCoordinates","latitude":32.0929043,"longitude":34.8563827},"openingHours":"Su-Th 09:00-18:00"}
+   "geo":{"@type":"GeoCoordinates","latitude":32.0929043,"longitude":34.8563827},"openingHours":"Su-Th 09:00-18:00",
+   "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.5","reviewCount":"16"}}
   </script>
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol></svg>
+  <a class="wa-fab" href="https://wa.me/97239245645" target="_blank" rel="noopener" aria-label="שליחת קובץ או הודעה בוואטסאפ"><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg><span>שלחו קובץ</span></a>
   <a class="skip" href="#main">דילוג לתוכן</a>
+  <div class="progress" aria-hidden="true"></div>
   <header class="nav" data-nav>
     <a class="brand" href="#top" aria-label="אלון צילומים, לראש הדף"><span class="brand__mark" aria-hidden="true">א</span>אלון צילומים</a>
     <nav class="nav__links" aria-label="ניווט ראשי">
-      <a href="#print">מה מדפיסים</a><a href="#reviews">לקוחות</a><a href="#contact">הגעה ושעות</a>
+      <a href="#print">מה מדפיסים</a><a href="#cards">כרטיסי ביקור</a><a href="#process">איך זה עובד</a><a href="#reviews">לקוחות</a><a href="#faq">שאלות</a><a href="#contact">הגעה ושעות</a>
     </nav>
     <a class="nav__call" href="tel:+97239245645"><bdi dir="ltr">03-924-5645</bdi></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="mmenu" aria-label="תפריט" data-burger><i></i><i></i></button>
   </header>
+  <div class="mmenu" id="mmenu" data-mmenu>
+    <a href="#print">מה מדפיסים</a><a href="#cards">כרטיסי ביקור</a><a href="#process">איך זה עובד</a><a href="#reviews">לקוחות</a><a href="#faq">שאלות</a><a href="#contact">הגעה ושעות</a>
+    <p><a href="tel:+97239245645"><bdi dir="ltr">03-924-5645</bdi></a></p>
+  </div>
 
   <main id="main">
     <section class="hero" id="top" data-hero aria-labelledby="hero-title">
@@ -41,7 +53,7 @@
           <p>שירותי דפוס בהמרץ 22, פתח תקווה. רולאפים, כרטיסי ביקור, מדבקות והזמנות, מקובץ ועד מוצר מוכן.</p>
           <div class="hero__cta">
             <a class="btn btn--solid" href="tel:+97239245645">להזמנת עבודה</a>
-            <a class="btn btn--line" href="#print">מה מדפיסים</a>
+            <a class="btn btn--wa" href="https://wa.me/97239245645" target="_blank" rel="noopener"><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>שלחו קובץ בוואטסאפ</a>
           </div>
         </div>
 
@@ -66,39 +78,212 @@
       </div>
     </section>
 
+    <div class="band" aria-hidden="true">
+      <div class="band__track">
+        <span>רולאפים</span><i class="dot dot--c"></i><span>כרטיסי ביקור</span><i class="dot dot--m"></i><span>מדבקות</span><i class="dot dot--y"></i><span>תפריטים</span><i class="dot dot--k"></i><span>הזמנות לחתונה</span><i class="dot dot--c"></i><span>פליירים</span><i class="dot dot--m"></i><span>חוצצים</span><i class="dot dot--y"></i><span>הדפסה דיגיטלית</span><i class="dot dot--k"></i>
+        <span>רולאפים</span><i class="dot dot--c"></i><span>כרטיסי ביקור</span><i class="dot dot--m"></i><span>מדבקות</span><i class="dot dot--y"></i><span>תפריטים</span><i class="dot dot--k"></i><span>הזמנות לחתונה</span><i class="dot dot--c"></i><span>פליירים</span><i class="dot dot--m"></i><span>חוצצים</span><i class="dot dot--y"></i><span>הדפסה דיגיטלית</span><i class="dot dot--k"></i>
+      </div>
+    </div>
+
+    <section class="section intro" aria-labelledby="intro-title">
+      <div class="intro__text">
+        <p class="eyebrow reveal">המרץ 22, פתח תקווה</p>
+        <h2 id="intro-title" class="h2" data-split>מקובץ במחשב <mark class="hl">למוצר ביד.</mark></h2>
+        <p class="lead reveal">דפוס שכונתי עם יכולות של בית דפוס. עסקים מגיעים בשביל רולאפים וכרטיסי ביקור, זוגות בשביל הזמנות ותפריטים לחתונה, וכולם חוזרים בגלל היחס.</p>
+        <dl class="cmyk-stats reveal">
+          <div class="c"><dd data-count="4.5">4.5</dd><dt>דירוג בגוגל</dt></div>
+          <div class="m"><dd data-count="16">16</dd><dt>ביקורות</dt></div>
+          <div class="y"><dd>9–18</dd><dt>ראשון עד חמישי</dt></div>
+          <div class="k"><dd>היום</dd><dt>הדפסה באותו יום, כשאפשר</dt></div>
+        </dl>
+      </div>
+      <figure class="media intro__media reveal curtain">
+        <img src="https://images.unsplash.com/photo-1758183961426-88d64eb5f787?auto=format&fit=crop&w=1100&h=1300&q=74" alt="מכונת דפוס עם גלילי דיו" loading="lazy" />
+        <span class="regmark" aria-hidden="true"></span>
+      </figure>
+    </section>
+
     <section class="section print" id="print" aria-labelledby="print-title">
-      <h2 id="print-title" class="h2 reveal">מה מדפיסים אצל אלון</h2>
-      <p class="lead reveal">עבודות לעסקים ולאירועים. מביאים קובץ או רעיון, ויוצאים עם מוצר מוכן.</p>
-      <div class="products">
-        <article class="product product--rollup reveal"><div class="product__art"><span></span></div><h3>רולאפים</h3><p>לכנסים, לחנות ולתערוכות. מגיעים עם מתקן ותיק נשיאה.</p></article>
-        <article class="product product--cards reveal"><div class="product__art"><span></span><span></span><span></span></div><h3>כרטיסי ביקור</h3><p>הכרטיס שנשאר בכיס של הלקוח. הדפסה חדה על נייר איכותי.</p></article>
-        <article class="product product--stickers reveal"><div class="product__art"><span></span><span></span><span></span><span></span></div><h3>מדבקות ותפריטים</h3><p>לחתונות, לאירועים ולמוצרים, בדיוק לפי הבקשה.</p></article>
-        <article class="product product--invites reveal"><div class="product__art"><span></span></div><h3>הזמנות ודפוס כללי</h3><p>הזמנות, פליירים, צילומים והדפסות דיגיטליות.</p></article>
+      <div class="head">
+        <div>
+          <p class="eyebrow reveal">מה מדפיסים</p>
+          <h2 id="print-title" class="h2" data-split>שש עבודות, מדפסת אחת שלא נחה.</h2>
+        </div>
+        <p class="lead reveal">גללו דרך המוצרים. כל אחד מהם יוצא מכאן עם בדיקה לפני הדפסה, ובמחיר הגיוני.</p>
+      </div>
+      <div class="scrolly" data-scrolly>
+        <div class="scrolly__steps">
+          <article class="step" data-step="1">
+            <div class="step__img"><img src="https://images.unsplash.com/photo-1693031630369-bd429a57f115?auto=format&fit=crop&w=1000&h=640&q=72" alt="מדפסת רחבה מדפיסה באנר" loading="lazy" /></div>
+            <span class="step__tag c">01</span><h3>רולאפים</h3>
+            <p>לכנסים, לתערוכות ולחלון הראווה. הדפסה בפורמט רחב, צבעים חזקים, ומוכן להעמיד.</p>
+            <q>״עובד איתם קבוע בנוגע לרולאפים וכרטיסי ביקור.״ <small>דניאל יהודה</small></q>
+          </article>
+          <article class="step" data-step="2">
+            <div class="step__img"><img src="https://images.unsplash.com/photo-1628891439478-c613e85af7d6?auto=format&fit=crop&w=1000&h=640&q=72" alt="כרטיסי ביקור" loading="lazy" /></div>
+            <span class="step__tag m">02</span><h3>כרטיסי ביקור</h3>
+            <p>הכרטיס שנשאר בכיס של הלקוח. הדפסה חדה, נייר עבה, וחיתוך מדויק.</p>
+          </article>
+          <article class="step" data-step="3">
+            <div class="step__img"><img src="https://images.unsplash.com/photo-1625768376503-68d2495d78c5?auto=format&fit=crop&w=1000&h=640&q=72" alt="מדבקות מודפסות" loading="lazy" /></div>
+            <span class="step__tag y">03</span><h3>מדבקות ותפריטים</h3>
+            <p>מדבקות למוצרים ולאירועים, ותפריטים לשולחנות. לפי מידה, לפי צבע, לפי הבקשה.</p>
+            <q>״עשו הכל לפי בקשותינו מא׳ ועד ת׳ עם מחירים הגיוניים.״ <small>דנה אשכנזי</small></q>
+          </article>
+          <article class="step" data-step="4">
+            <div class="step__img"><img src="https://images.unsplash.com/photo-1764731080480-58b18e519bd9?auto=format&fit=crop&w=1000&h=640&q=72" alt="הזמנות לחתונה" loading="lazy" /></div>
+            <span class="step__tag k">04</span><h3>הזמנות לחתונה</h3>
+            <p>הזמנות, תפריטים ומדבקות לאירוע, באותו קו עיצובי. מסדרים איתכם כל פרט.</p>
+            <q>״עשו לנו הדפסת הזמנות לחתונה, מאוד נהננו מהשירות.״ <small>ירדן מאור</small></q>
+          </article>
+          <article class="step" data-step="5">
+            <div class="step__img"><img src="https://images.unsplash.com/photo-1769893715447-8f12c382e49c?auto=format&fit=crop&w=1000&h=640&q=72" alt="עלונים מקופלים" loading="lazy" /></div>
+            <span class="step__tag c">05</span><h3>פליירים וחוצצים</h3>
+            <p>פליירים, עלונים וחוצצים לקלסרים. כמויות קטנות או גדולות, במהירות.</p>
+            <q>״כרטיסי ביקור, מדבקות, חוצצים ופלאיירים, איכותיים וברמה מאד גבוהה.״ <small>מיקי גרוסמן</small></q>
+          </article>
+          <article class="step" data-step="6">
+            <div class="step__img"><img src="https://images.unsplash.com/photo-1503694978374-8a2fa686963a?auto=format&fit=crop&w=1000&h=640&q=72" alt="מכונת הדפסה" loading="lazy" /></div>
+            <span class="step__tag m">06</span><h3>צילום והדפסה דיגיטלית</h3>
+            <p>צילומים, הדפסות צבע ושחור לבן, ועבודות על נייר כרומו. גם עבודה חשובה של הרגע האחרון.</p>
+            <q>״צילמו לי עבודה חשובה על רבע גיליון כרומו ברמה גבוהה מאוד.״ <small>Doron Harati</small></q>
+          </article>
+        </div>
+        <div class="scrolly__media" aria-hidden="true">
+          <span class="scrolly__bar"></span>
+          <figure data-shot="1"><img src="https://images.unsplash.com/photo-1693031630369-bd429a57f115?auto=format&fit=crop&w=1100&h=1300&q=74" alt="" loading="lazy" /><figcaption>רולאפים</figcaption></figure>
+          <figure data-shot="2"><img src="https://images.unsplash.com/photo-1628891439478-c613e85af7d6?auto=format&fit=crop&w=1100&h=1300&q=74" alt="" loading="lazy" /><figcaption>כרטיסי ביקור</figcaption></figure>
+          <figure data-shot="3"><img src="https://images.unsplash.com/photo-1625768376503-68d2495d78c5?auto=format&fit=crop&w=1100&h=1300&q=74" alt="" loading="lazy" /><figcaption>מדבקות ותפריטים</figcaption></figure>
+          <figure data-shot="4"><img src="https://images.unsplash.com/photo-1764731080480-58b18e519bd9?auto=format&fit=crop&w=1100&h=1300&q=74" alt="" loading="lazy" /><figcaption>הזמנות לחתונה</figcaption></figure>
+          <figure data-shot="5"><img src="https://images.unsplash.com/photo-1769893715447-8f12c382e49c?auto=format&fit=crop&w=1100&h=1300&q=74" alt="" loading="lazy" /><figcaption>פליירים וחוצצים</figcaption></figure>
+          <figure data-shot="6"><img src="https://images.unsplash.com/photo-1503694978374-8a2fa686963a?auto=format&fit=crop&w=1100&h=1300&q=74" alt="" loading="lazy" /><figcaption>צילום והדפסה דיגיטלית</figcaption></figure>
+        </div>
       </div>
     </section>
 
-    <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
-      <h2 id="reviews-title" class="h2 reveal">לקוחות שחוזרים</h2>
-      <div class="quotes">
-        <figure class="quote reveal"><blockquote>"עובד איתם קבוע בנוגע לרולאפים וכרטיסי ביקור. אנשים נחמדים ומקצועיים, מומלץ בחום!"</blockquote><figcaption>דניאל יהודה, ביקורת בגוגל</figcaption></figure>
-        <figure class="quote reveal"><blockquote>"עשיתי אצלהם הזמנות לחתונה, תפריטים במדבקות. נעימים, מקצועיים, עשו הכל לפי בקשותינו מא' ועד ת' עם מחירים הגיוניים. ממליצה בחום"</blockquote><figcaption>דנה אשכנזי, ביקורת בגוגל</figcaption></figure>
+    <section class="section cardsfan" id="cards" aria-labelledby="cards-title">
+      <div class="cardsfan__text">
+        <p class="eyebrow reveal">כרטיסי ביקור</p>
+        <h2 id="cards-title" class="h2" data-split>הדבר הקטן שמספר עליכם הכי הרבה.</h2>
+        <p class="lead reveal">מביאים לוגו ופרטים, או קובץ מוכן. בודקים איתכם הגהה, מדפיסים וחותכים. לקוחות קבועים מזמינים מכאן שוב ושוב.</p>
+        <ul class="ticks reveal"><li>נייר עבה ואיכותי</li><li>צד אחד או שניים</li><li>הגהה לפני הדפסה</li><li>כמויות קטנות וגדולות</li></ul>
+        <div class="ctas reveal">
+          <a class="btn btn--wa" href="https://wa.me/97239245645" target="_blank" rel="noopener" data-magnetic><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>שלחו קובץ בוואטסאפ</a>
+        </div>
       </div>
-      <a class="gmore reveal" href="https://www.google.com/maps/place/?q=place_id:ChIJLcub8PtJHRURedhQcL1HGXw" target="_blank" rel="noopener">לביקורות בגוגל</a>
+      <div class="fan" data-fan aria-hidden="true">
+        <img style="--fx:-60%;--fy:30%;--fr:-28deg" src="https://images.unsplash.com/photo-1718670013921-2f144aba173a?auto=format&fit=crop&w=700&h=440&q=72" alt="" loading="lazy" />
+        <img style="--fx:-20%;--fy:60%;--fr:-12deg" src="https://images.unsplash.com/photo-1777652918682-dec5c79d1301?auto=format&fit=crop&w=700&h=440&q=72" alt="" loading="lazy" />
+        <img style="--fx:25%;--fy:55%;--fr:14deg" src="https://images.unsplash.com/photo-1777652918753-d66882b15391?auto=format&fit=crop&w=700&h=440&q=72" alt="" loading="lazy" />
+        <img style="--fx:60%;--fy:25%;--fr:30deg" src="https://images.unsplash.com/photo-1628891439478-c613e85af7d6?auto=format&fit=crop&w=700&h=440&q=72" alt="" loading="lazy" />
+      </div>
+    </section>
+
+    <section class="section process-wrap" id="process" aria-labelledby="process-title">
+      <div class="head">
+        <div>
+          <p class="eyebrow reveal">איך זה עובד</p>
+          <h2 id="process-title" class="h2" data-split>ארבעה צעדים, <mark class="hl">לפעמים באותו יום.</mark></h2>
+        </div>
+        <p class="lead reveal">לקוחה כתבה שהמענה היה מהיר, ההזמנה סודרה במהירות, והעבודה הודפסה כבר באותו היום.</p>
+      </div>
+      <ol class="process">
+        <li class="reveal"><h3>שולחים קובץ</h3><p>בוואטסאפ, במייל או על דיסק און קי. אין קובץ? מספרים מה צריך.</p></li>
+        <li class="reveal"><h3>הגהה</h3><p>בודקים יחד גודל, צבעים ונייר, ומתקנים לפני שמדפיסים.</p></li>
+        <li class="reveal"><h3>הדפסה</h3><p>הדפסה דיגיטלית איכותית, חיתוך וגימור.</p></li>
+        <li class="reveal"><h3>איסוף</h3><p>אוספים מהמרץ 22, ראשון עד חמישי בין 9:00 ל-18:00.</p></li>
+      </ol>
+    </section>
+
+    <section class="gallery" data-gallery aria-labelledby="gallery-title">
+      <div class="gallery__pin">
+        <div class="gallery__head">
+          <div>
+            <p class="eyebrow reveal">מאחורי הדלפק</p>
+            <h2 id="gallery-title" class="h2" data-split>נייר, דיו, וצבעים מדויקים.</h2>
+          </div>
+        </div>
+        <div class="gallery__track">
+          <figure><img src="https://images.unsplash.com/photo-1750537735437-847075c29538?auto=format&fit=crop&w=800&h=1000&q=72" alt="מדפים עם נייר צבעוני" loading="lazy" /><figcaption>מלאי נייר</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1715154470884-1c2be0b0129f?auto=format&fit=crop&w=800&h=800&q=72" alt="זכוכית מגדלת על סקאלת צבעים" loading="lazy" /><figcaption>בדיקת צבע</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1581079289196-67865ea83118?auto=format&fit=crop&w=1000&h=750&q=72" alt="מניפת דוגמאות נייר" loading="lazy" /><figcaption>דוגמאות נייר</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1642480532034-362360552ccb?auto=format&fit=crop&w=800&h=1000&q=72" alt="מניפת גווני צבע" loading="lazy" /><figcaption>גוונים</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1693658353360-10f7326e7113?auto=format&fit=crop&w=800&h=800&q=72" alt="מכונת חיתוך נייר" loading="lazy" /><figcaption>חיתוך</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1632610992723-82d7c212f6d7?auto=format&fit=crop&w=1000&h=750&q=72" alt="הזמנות לחתונה" loading="lazy" /><figcaption>הזמנות</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1621252756235-7f37e5e5125e?auto=format&fit=crop&w=800&h=1000&q=72" alt="מדבקות" loading="lazy" /><figcaption>מדבקות</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1557499305-bd68d0ad468d?auto=format&fit=crop&w=800&h=800&q=72" alt="תפריטים מודפסים" loading="lazy" /><figcaption>תפריטים</figcaption></figure>
+        </div>
+        <div class="gallery__bar"><span></span></div>
+      </div>
+    </section>
+
+    <section class="section reviews2" id="reviews" aria-labelledby="reviews-title">
+      <div class="reviews2__top">
+        <div class="score">
+          <span class="score__num" data-count="4.5">4.5</span>
+          <div class="score__meta">
+            <span class="stars" aria-label="4.5 מתוך 5 כוכבים">★★★★★</span>
+            <h2 id="reviews-title" class="h2" data-split>לקוחות שחוזרים, 16 ביקורות בגוגל.</h2>
+          </div>
+        </div>
+        <a class="gbadge" href="https://www.google.com/maps/place/?q=place_id:ChIJLcub8PtJHRURedhQcL1HGXw" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2.1-1.9 3.3-4.8 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1.1-3.7 1.1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.2a6.6 6.6 0 0 1 0-4.3V7.1H2.1a11 11 0 0 0 0 9.9z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg>כל הביקורות בגוגל</a>
+      </div>
+      <div class="rgrid">
+        <figure class="rcard rcard--feature tilt reveal"><span class="stars">★★★★★</span><blockquote>שירות מקסים, כאחד שמשתמש בכל הקשת הרחבה של המוצרים שלהם- החל מכרטיסי ביקור וכלה במדבקות, חוצצים ופלאיירים, אני יכול להמליץ עליהם בחום- איכותיים וברמה מאד גבוהה</blockquote><figcaption class="rcard__who"><span class="rcard__av">מ</span><span><strong>מיקי גרוסמן</strong><small>ביקורת בגוגל</small></span></figcaption></figure>
+        <figure class="rcard rc-c tilt reveal"><span class="stars">★★★★★</span><blockquote>עשיתי אצלהם הזמנות לחתונה, תפריטים במדבקות. נעימים, מקצועיים, עשו הכל לפי בקשותינו מא' ועד ת' עם מחירים הגיוניים. ממליצה בחום</blockquote><figcaption class="rcard__who"><span class="rcard__av">ד</span><span><strong>דנה אשכנזי</strong><small>ביקורת בגוגל</small></span></figcaption></figure>
+        <figure class="rcard rc-m tilt reveal"><span class="stars">★★★★★</span><blockquote>המענה היה מהיר ומקצועי, בוצע סידור ההזמנה במהירות והדפיסו כבר באותו היום באיכות מעולה! מומלץ בחום</blockquote><figcaption class="rcard__who"><span class="rcard__av">ש</span><span><strong>שירה צברי</strong><small>ביקורת בגוגל</small></span></figcaption></figure>
+        <figure class="rcard rc-y tilt reveal"><span class="stars">★★★★★</span><blockquote>עובד איתם קבוע בנוגע לרולאפים וכרטיסי ביקור. אנשים נחמדים ומקצועיים, מומלץ בחום!</blockquote><figcaption class="rcard__who"><span class="rcard__av">ד</span><span><strong>דניאל יהודה</strong><small>ביקורת בגוגל</small></span></figcaption></figure>
+        <figure class="rcard rc-c tilt reveal"><span class="stars">★★★★★</span><blockquote>מדהימים! עשו לנו הדפסת הזמנות לחתונה, מאוד נהננו מהשירות, היחס, המחיר ההוגן. מומלצים בחום!</blockquote><figcaption class="rcard__who"><span class="rcard__av">י</span><span><strong>ירדן מאור</strong><small>ביקורת בגוגל</small></span></figcaption></figure>
+        <figure class="rcard rc-m tilt reveal"><span class="stars">★★★★★</span><blockquote>דפוס מעולה, צילמו לי עבודה חשובה על רבע גיליון כרומו ברמה גבוהה מאוד עם שרות אדיב, מומלץ ביותר</blockquote><figcaption class="rcard__who"><span class="rcard__av">D</span><span><strong lang="en">Doron Harati</strong><small>ביקורת בגוגל</small></span></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="faq__head">
+        <p class="eyebrow reveal">שאלות</p>
+        <h2 id="faq-title" class="h2" data-split>לפני שמזמינים.</h2>
+      </div>
+      <div class="faq__list">
+        <details class="reveal" open><summary>איך שולחים קובץ להדפסה?</summary><div><p>הכי פשוט בוואטסאפ, או שמגיעים עם הקובץ לחנות. אם עוד אין קובץ, מספרים מה צריך ומתאמים את הפרטים.</p></div></details>
+        <details class="reveal"><summary>אפשר לקבל עבודה באותו יום?</summary><div><p>בהרבה מקרים כן. לקוחות כותבים שהעבודה הודפסה באותו היום. התקשרו ונבדוק מה אפשר לפי סוג העבודה והכמות.</p></div></details>
+        <details class="reveal"><summary>אתם מדפיסים הזמנות ותפריטים לחתונה?</summary><div><p>כן, הזמנות, תפריטים ומדבקות לאירועים הם מהעבודות שלקוחות הכי ממליצים עליהן.</p></div></details>
+        <details class="reveal"><summary>מה שעות הפתיחה?</summary><div><p>ראשון עד חמישי, 9:00 עד 18:00. שישי ושבת סגור.</p></div></details>
+        <details class="reveal"><summary>איפה אתם נמצאים?</summary><div><p>ברחוב המרץ 22 בפתח תקווה.</p></div></details>
+      </div>
+    </section>
+
+    <section class="ctaband" data-zoom aria-labelledby="cta-title">
+      <img src="https://images.unsplash.com/photo-1750537735437-847075c29538?auto=format&fit=crop&w=2000&h=1200&q=72" alt="" loading="lazy" />
+      <p class="eyebrow reveal">יש לכם קובץ?</p>
+      <h2 id="cta-title" class="h2" data-split>שלחו עכשיו, ונחזור עם הצעה.</h2>
+      <p class="reveal">רולאפ לכנס, כרטיסי ביקור לעסק או הזמנות לחתונה. מדפיסים בפתח תקווה, מהר ובמחיר הוגן.</p>
+      <div class="ctas reveal">
+        <a class="btn btn--wa" href="https://wa.me/97239245645" target="_blank" rel="noopener" data-magnetic><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>שלחו בוואטסאפ</a>
+        <a class="btn btn--line" href="tel:+97239245645">התקשרו <bdi dir="ltr">03-924-5645</bdi></a>
+      </div>
     </section>
 
     <section class="section contact" id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title" class="h2 reveal">המרץ 22, פתח תקווה</h2>
+      <p class="eyebrow reveal">הגעה ושעות</p>
+      <h2 id="contact-title" class="h2" data-split>המרץ 22, פתח תקווה</h2>
       <a class="contact__phone reveal" href="tel:+97239245645"><bdi dir="ltr">03-924-5645</bdi></a>
       <dl class="facts reveal">
         <div><dt>ראשון עד חמישי</dt><dd>9:00 עד 18:00</dd></div>
-        <div><dt>שישי ושבת</dt><dd>סגור</dd></div>
-        <div><dt>עבודה דחופה?</dt><dd>התקשרו ונבדוק מה אפשר</dd></div>
+        <div><dt>וואטסאפ</dt><dd><a class="wa-link" href="https://wa.me/97239245645" target="_blank" rel="noopener"><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>שליחת קובץ</a></dd></div>
+        <div><dt>ניווט</dt><dd><a class="navlink" href="https://www.google.com/maps/search/?api=1&query=32.0929043,34.8563827&query_place_id=ChIJLcub8PtJHRURedhQcL1HGXw" target="_blank" rel="noopener">פתיחה בגוגל מפות</a></dd></div>
       </dl>
       <div class="map reveal"><iframe title="מפה: אלון צילומים, המרץ 22 פתח תקווה" src="https://maps.google.com/maps?q=32.0929043,34.8563827&z=16&hl=iw&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
     </section>
   </main>
 
-  <footer class="footer"><span>© אלון צילומים דיגיטליים, פתח תקווה</span><a href="#top">חזרה למעלה</a></footer>
+  <footer class="footer-wrap">
+    <div class="footer__xl" aria-hidden="true"><div class="word">אלון<span class="c">.</span><span class="m">.</span><span class="y">.</span></div></div>
+    <div class="footer__cols">
+      <div><h4>מדפיסים</h4><a href="#print">רולאפים ומדבקות</a><a href="#cards">כרטיסי ביקור</a><a href="#faq">שאלות נפוצות</a></div>
+      <div><h4>יצירת קשר</h4><a href="tel:+97239245645"><bdi dir="ltr">03-924-5645</bdi></a><a class="wa-link" href="https://wa.me/97239245645" target="_blank" rel="noopener"><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>וואטסאפ</a><span>המרץ 22, פתח תקווה</span></div>
+      <div><h4>אלון צילומים דיגיטליים</h4><span>© שירותי דפוס, פתח תקווה</span><a href="#top">חזרה למעלה ↑</a></div>
+    </div>
+  </footer>
   <nav class="actionbar" aria-label="פעולות מהירות">
     <a href="tel:+97239245645">התקשרו</a>
     <a href="https://www.google.com/maps/search/?api=1&query=32.0929043,34.8563827&query_place_id=ChIJLcub8PtJHRURedhQcL1HGXw" target="_blank" rel="noopener">ניווט</a>
@@ -107,5 +292,7 @@
   <script src="vendor/lenis.min.js"></script>
   <script src="js/hero.js?v=1"></script>
   <script src="js/kit.js?v=1"></script>
+  <script src="js/sections.js?v=1"></script>
+  <script src="js/fx.js?v=1"></script>
 </body>
 </html>
